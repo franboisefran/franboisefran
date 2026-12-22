@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Fran! 🍉 (aka franzoca)</h1>
+<h1 align="center">hi, I'm Fran! 🍉 (aka franzoca)</h1>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Style-Neobrutalism-FC5A68?style=for-the-badge&labelColor=00A86B" alt="Style: Neobrutalism" />
